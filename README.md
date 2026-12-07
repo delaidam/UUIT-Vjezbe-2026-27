@@ -1,0 +1,1 @@
+Unutar ovog brancha pratimo izmjene, zadace i aktivnost
