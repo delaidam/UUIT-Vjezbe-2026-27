@@ -1,0 +1,117 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+/* Header – Flexbox */
+.zaglavlje {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+    background-color: #2c3e50;
+    color: #fff;
+    text-align: center;
+}
+
+.zaglavlje h1 {
+    margin: 0;
+}
+
+.podnaslov {
+    margin: 5px 0 0;
+}
+
+/* Block layout – glavni sadržaj */
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+/* Grid – interesi i ciljevi jedno pored drugog */
+.liste {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    background: none;
+    padding: 0;
+}
+
+.kartica {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+/* Tabela */
+.tabela-omotac {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px 10px;
+    text-align: left;
+}
+
+thead {
+    background-color: #2c3e50;
+    color: #fff;
+}
+
+/* Linkovi – Flexbox */
+.lista-linkova {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.lista-linkova li {
+    background-color: #eaeaea;
+    padding: 8px 14px;
+    border-radius: 4px;
+}
+
+/* Kontakt */
+.kontakt {
+    max-width: 1000px;
+    margin: 0 auto 30px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 6px;
+}
+
+address {
+    font-style: normal;
+}
+
+/* Mobilni prikaz */
+@media (max-width: 700px) {
+    .liste {
+        grid-template-columns: 1fr;
+    }
+}
