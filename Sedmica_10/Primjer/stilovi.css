@@ -1,0 +1,92 @@
+/* Osnovni stilovi */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    color: #1c2333;
+    background-color: #f4f0e7;
+}
+
+.container {
+    max-width: 840px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+/* Navigacija */
+header, footer {
+    background-color: #2449c4;
+    color: white;
+    padding: 16px;
+}
+
+.navigacija {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    max-width: 840px;
+    margin: 0 auto;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+nav a, footer a {
+    color: white;
+}
+
+nav a:hover {
+    text-decoration: none;
+}
+
+/* Sekcije */
+main section {
+    background-color: white;
+    margin-bottom: 16px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.uvod {
+    background-color: #f9db80;
+}
+
+h1, h2, h3 {
+    margin-top: 0;
+}
+
+.grupa-listi {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.grupa-listi div {
+    flex: 1 1 250px;
+}
+
+/* Tabela */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #a9a6a0;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #ece9e1;
+}
+
+/* Kontakt */
+footer {
+    text-align: center;
+}
