@@ -1,7 +1,7 @@
 # Uvod u informacione tehnologije 2026/2027
 
 Univerzitet u Zenici · Politehnički fakultet · Softversko inženjerstvo
-Vježbe za grupu A · asistentica Delaida Muminović
+Vježbe za grupu A · stručnjak iz prakse Delaida Muminović
 
 Ovdje se nalaze materijali i primjeri sa vježbi. Radite na svojoj GitHub grani; upute za projektnu zadaću i njena službena predaja nalaze se na Google Classroomu.
 
