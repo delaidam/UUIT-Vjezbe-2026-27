@@ -1,0 +1,30 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    background-color: #f4f0e7;
+    color: #1c2333;
+}
+
+header {
+    background-color: #2449c4;
+    color: white;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    margin-right: 15px;
+}
+
+main {
+    max-width: 840px;
+    margin: 20px auto;
+    padding: 0 16px;
+}
+
+section {
+    background-color: white;
+    margin-bottom: 16px;
+    padding: 20px;
+}
